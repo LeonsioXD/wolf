@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexGit - El futuro de la colaboración de código</title>
+    <meta name="description" content="Una plataforma moderna y rápida para alojar código, colaborar y desplegar con facilidad.">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">
+            <i class="fa-brands fa-git-alt"></i>
+            <span>NexGit</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#features">Características</a></li>
+            <li><a href="#enterprise">Empresas</a></li>
+            <li><a href="#pricing">Precios</a></li>
+            <li><a href="#docs">Documentación</a></li>
+        </ul>
+        <div class="nav-actions">
+            <a href="#" class="btn-text">Iniciar Sesión</a>
+            <a href="#" class="btn-primary">Registrarse</a>
+        </div>
+        <div class="mobile-menu">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="glow-bg"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Donde el código cobra <span class="gradient-text">vida</span></h1>
+            <p class="hero-description">
+                NexGit es la plataforma para desarrolladores modernos. Construye, colabora, prueba y despliega a la velocidad de la luz en un entorno seguro e inteligente.
+            </p>
+            <div class="hero-buttons">
+                <a href="#" class="btn-primary btn-large">Comienza gratis</a>
+                <a href="#" class="btn-secondary btn-large">
+                    <i class="fa-solid fa-terminal"></i> nexgit init
+                </a>
+            </div>
+            
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number">50M+</span>
+                    <span class="stat-label">Desarrolladores</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">200M+</span>
+                    <span class="stat-label">Repositorios</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">99.9%</span>
+                    <span class="stat-label">Uptime</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="code-editor pulse-effect">
+                <div class="editor-header">
+                    <div class="dots">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                    </div>
+                    <div class="file-name">app.js</div>
+                </div>
+                <div class="editor-body">
+                    <pre><code><span class="keyword">import</span> { Server } <span class="keyword">from</span> <span class="string">'nexgit-cloud'</span>;
+
+<span class="keyword">const</span> app = <span class="keyword">new</span> Server();
+
+app.<span class="method">deploy</span>({
+  <span class="property">name</span>: <span class="string">'my-awesome-app'</span>,
+  <span class="property">branch</span>: <span class="string">'main'</span>,
+  <span class="property">autoSync</span>: <span class="boolean">true</span>
+}).<span class="method">then</span>(url => {
+  <span class="function">console</span>.<span class="method">log</span>(<span class="string">`🚀 Desplegado en: ${url}`</span>);
+});</code></pre>
+                </div>
+            </div>
+            <!-- Decorative floating elements -->
+            <div class="floating-icon icon-1"><i class="fa-brands fa-react"></i></div>
+            <div class="floating-icon icon-2"><i class="fa-brands fa-python"></i></div>
+            <div class="floating-icon icon-3"><i class="fa-brands fa-docker"></i></div>
+        </div>
+    </header>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="section-header">
+            <h2>Todo lo que necesitas, en un solo lugar</h2>
+            <p>Herramientas diseñadas para potenciar tu flujo de trabajo de principio a fin.</p>
+        </div>
+        
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon gradient-1">
+                    <i class="fa-solid fa-code-branch"></i>
+                </div>
+                <h3>Control de Versiones</h3>
+                <p>Gestión de ramas ultra rápida con resolución de conflictos asistida por IA. Tu código siempre seguro.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon gradient-2">
+                    <i class="fa-solid fa-users"></i>
+                </div>
+                <h3>Colaboración Global</h3>
+                <p>Code reviews integrados, discusiones en línea e integraciones con tus herramientas favoritas.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon gradient-3">
+                    <i class="fa-solid fa-rocket"></i>
+                </div>
+                <h3>CI/CD Integrado</h3>
+                <p>Automatiza tus pruebas y despliegues directamente desde tu repositorio sin configurar bots externos.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon gradient-4">
+                    <i class="fa-solid fa-shield-halved"></i>
+                </div>
+                <h3>Seguridad Avanzada</h3>
+                <p>Análisis estático de código, detección de secretos y gestión de vulnerabilidades en tiempo real.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="logo">
+                    <i class="fa-brands fa-git-alt"></i>
+                    <span>NexGit</span>
+                </div>
+                <p>Innovando en la forma en que el mundo construye software.</p>
+            </div>
+            <div class="footer-links">
+                <div class="link-group">
+                    <h4>Producto</h4>
+                    <a href="#">Características</a>
+                    <a href="#">Seguridad</a>
+                    <a href="#">Team</a>
+                    <a href="#">Enterprise</a>
+                </div>
+                <div class="link-group">
+                    <h4>Recursos</h4>
+                    <a href="#">Documentación</a>
+                    <a href="#">Blog</a>
+                    <a href="#">Comunidad</a>
+                    <a href="#">APIs</a>
+                </div>
+                <div class="link-group">
+                    <h4>Empresa</h4>
+                    <a href="#">Acerca de</a>
+                    <a href="#">Carreras</a>
+                    <a href="#">Contacto</a>
+                    <a href="#">Privacidad</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 NexGit Inc. Todos los derechos reservados.</p>
+            <div class="social-links">
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-github"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
